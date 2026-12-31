@@ -1,6 +1,6 @@
 # APEX-Net
 
-**Give the Extremes a Chance: From Possibility to Plausibility in Extreme Precipitation Forecasting**
+**APEX-Net: Improving extreme precipitation forecasts through spatially adaptive candidate selection**
 
 Junjie Chen, Mingtao Zhu, Xiaojie Li, Zhanao Huang, Imran Mumtaz, Liu Yang, Yuanchang Dong, and Xi Wu
 
