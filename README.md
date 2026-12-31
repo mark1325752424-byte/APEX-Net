@@ -68,7 +68,7 @@ For ERA5-Land, convert accumulated precipitation to hourly amounts before saving
 
 ### SEVIR-LR
 
-Use the [SEVIR-LR](https://github.com/Erik-Wikingsson/DAWIS/) catalog and HDF5 files. Each catalog entry points to `data/sevir-lr/data/<file_name>`. The `vil` array has shape `[events, 128, 128, frames]` with 24 or 25 frames at 10-minute intervals. The loader uses the first 24 frames and replaces missing code 255 with zero before computing the 95th percentile of all training VIL values.
+Use the [SEVIR-LR](https://github.com/gaozhihan/PreDiff#datasets) catalog and HDF5 files. Each catalog entry points to `data/sevir-lr/data/<file_name>`. The `vil` array has shape `[events, 128, 128, frames]` with 24 or 25 frames at 10-minute intervals. The loader uses the first 24 frames and replaces missing code 255 with zero before computing the 95th percentile of all training VIL values.
 
 For all four datasets, the loader standardizes inputs using the training mean and standard deviation. A target cell is positive when its observed value reaches or exceeds the training threshold.
 
